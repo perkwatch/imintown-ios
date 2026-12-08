@@ -1,0 +1,24 @@
+{
+	"android": {
+		"allowMixedContent": false
+	},
+	"appId": "app.imintown.town",
+	"appName": "Town",
+	"backgroundColor": "#ffffff",
+	"ios": {
+		"contentInset": "always",
+		"preferredContentMode": "mobile",
+		"backgroundColor": "#ffffff"
+	},
+	"server": {
+		"androidScheme": "https",
+		"cleartext": false,
+		"url": "https://imintown.app"
+	},
+	"webDir": "www",
+	"packageClassList": [
+		"PushNotificationsPlugin",
+		"SharePlugin",
+		"SplashScreenPlugin"
+	]
+}
