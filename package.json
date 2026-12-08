@@ -1,0 +1,22 @@
+{
+  "name": "imintown-shell",
+  "private": true,
+  "version": "1.0.0",
+  "description": "Town — Capacitor native shell (iOS) over the live web app at imintown.app, the house app-packaging pattern. The NEW Town app (Dec 2026), bundle app.imintown.town.",
+  "dependencies": {
+    "@capacitor/cli": "^7",
+    "@capacitor/core": "^7",
+    "@capacitor/ios": "^7",
+    "@capacitor/push-notifications": "^7",
+    "@capacitor/share": "^7",
+    "@capacitor/splash-screen": "^7"
+  },
+  "devDependencies": {
+    "@capacitor/assets": "^3.0.5"
+  },
+  "scripts": {
+    "add:ios": "npx cap add ios",
+    "assets": "npx @capacitor/assets generate",
+    "sync": "npx cap sync"
+  }
+}
